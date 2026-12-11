@@ -6,13 +6,15 @@ Marquee helps you decide what to watch, remember where you left off, and play th
 
 [Download for Windows x64](https://github.com/fabianuix/Marquee-Windows/releases/latest/download/Marquee-Setup-x64.exe) · [Release notes](https://github.com/fabianuix/Marquee-Windows/releases)
 
+On first launch, try the guided tour with a sample series. Add it, switch seasons, explore downloads, and mark an episode as watched. Everything you try in the tour stays in the demo. To take it again, open **Settings** and choose **Replay tour**.
+
 ## Find your next watch
 
-Browse new movies and series, search for a title, or filter by genre and year. Discover also suggests titles based on what you’ve watched. Open a title to see its trailer, cast, ratings, and available streaming providers for your region.
+Browse new movies and series, search for a title, or filter by genre and year, including Anime. Discover also suggests titles based on what you’ve watched. Open a title to see its trailer, cast, ratings, and available streaming providers for your region.
 
 ## Keep track of a series
 
-Add titles to your watchlist, mark episodes as watched, and set reminders for upcoming releases. Marquee remembers your selected season, shows viewing progress, and keeps finished titles in Previously Watched.
+Add titles to your watchlist, mark episodes as watched, and set reminders for upcoming releases. The season menu shows each season’s episode count and viewing progress. Marquee remembers your selected season and keeps finished titles in Previously Watched.
 
 ## Play your local library
 
