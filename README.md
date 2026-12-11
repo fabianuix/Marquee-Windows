@@ -4,7 +4,7 @@
 
 Marquee helps you decide what to watch, remember where you left off, and play the movies and series in your local library.
 
-[Windows releases](https://github.com/fabianuix/Marquee-Windows/releases)
+[Download for Windows x64](https://github.com/fabianuix/Marquee-Windows/releases/latest/download/Marquee-Setup-x64.exe) · [Release notes](https://github.com/fabianuix/Marquee-Windows/releases)
 
 ## Find your next watch
 
