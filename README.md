@@ -8,7 +8,7 @@
 
 Follow what you love, keep track of what's next, and watch your way.
 
-[Explore releases](https://github.com/fabianuix/marquee-windows-releases/releases)
+[Explore releases](https://github.com/fabianuix/Marquee-Windows/releases)
 
 </div>
 
@@ -24,6 +24,6 @@ Choose a release, download it to your library, and open it with your preferred W
 
 ### Updates and release notes
 
-New Windows releases and their changelogs will appear on the [Releases page](https://github.com/fabianuix/marquee-windows-releases/releases). Marquee checks for updates and shows what's new.
+New Windows releases and their changelogs will appear on the [Releases page](https://github.com/fabianuix/Marquee-Windows/releases). Marquee checks for updates and shows what's new.
 
 The Windows release is currently in development.
