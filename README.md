@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.jpg" alt="A cinematic collage of drama, mystery, science fiction and romance" width="100%">
+<img src="assets/marquee-cover.jpg" alt="A cinematic collage of drama, mystery, science fiction and romance" width="100%">
 
 # Marquee for Windows
 
