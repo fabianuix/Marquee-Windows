@@ -1,29 +1,23 @@
-<div align="center">
-
-<img src="assets/marquee-cover.jpg" alt="A cinematic collage of drama, mystery, science fiction and romance" width="100%">
+<img src="assets/marquee-cover.jpg" alt="Marquee for Windows with the Discover view and a movie and series watchlist" width="100%">
 
 # Marquee for Windows
 
-**Your movies and series, all together.**
+Marquee helps you decide what to watch, remember where you left off, and play the movies and series in your local library.
 
-Follow what you love, keep track of what's next, and watch your way.
+[Windows releases](https://github.com/fabianuix/Marquee-Windows/releases)
 
-[Explore releases](https://github.com/fabianuix/Marquee-Windows/releases)
+## Find your next watch
 
-</div>
+Browse new movies and series, search for a title, or filter by genre and year. Discover also suggests titles based on what you’ve watched. Open a title to see its trailer, cast, ratings, and available streaming providers for your region.
 
----
+## Keep track of a series
 
-### Your watchlist, beautifully organized
+Add titles to your watchlist, mark episodes as watched, and set reminders for upcoming releases. Marquee remembers your selected season, shows viewing progress, and keeps finished titles in Previously Watched.
 
-Bring movies and series into one place. See upcoming episodes, track what you've watched, and pick up where you left off.
+## Play your local library
 
-### Download and watch your way
+Link a video you already have or choose an available download by resolution. Open it in your preferred Windows player, find Romanian or English subtitles, and resume playback with supported players. Download sources, subtitles, and streaming listings vary by title.
 
-Choose a release, download it to your library, and open it with your preferred Windows video player. Marquee can find Romanian subtitles for your videos.
+## Install and update
 
-### Updates and release notes
-
-New Windows releases and their changelogs will appear on the [Releases page](https://github.com/fabianuix/Marquee-Windows/releases). Marquee checks for updates and shows what's new.
-
-The Windows release is currently in development.
+Run the x64 installer, then open Marquee from Start. Marquee checks for new releases while it’s running. You can also choose **Check for updates** from its Windows notification-area menu. Review the release notes, choose **Update app**, or come back later using the update badge. Updating preserves your watchlist, settings, and videos.
