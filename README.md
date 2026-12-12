@@ -20,8 +20,6 @@ Add titles to your watchlist, mark episodes as watched, and set reminders for up
 
 Link a video you already have or choose an available download by resolution. Follow the transfer speed and see how much has downloaded. Open the video in your preferred Windows player, find Romanian or English subtitles, and resume playback with supported players. Download sources, subtitles, and streaming listings vary by title.
 
-For an optional TorrentClaw account, open **Settings** and choose **Get a free key**. Enter your API key and choose **Save**.
-
 ## Install and update
 
 Run the x64 installer, then open Marquee from Start. Marquee checks for new releases while it’s running. You can also choose **Check for updates** from its Windows notification-area menu. Review the release notes, choose **Update app**, or come back later using the update badge. Starting with version 1.0.2, Marquee prepares future updates in the app and restarts to finish. Updating preserves your watchlist, settings, and videos.
